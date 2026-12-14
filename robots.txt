@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://flying-finish-rallysport.github.io/sitemap.xml
