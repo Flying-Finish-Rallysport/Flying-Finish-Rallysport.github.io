@@ -103,7 +103,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 @media (max-width:560px){.grid,.ladder,.cols3{grid-template-columns:1fr}section{padding:64px 0}}
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"VideoGame","name":"Flying Finish","alternateName":"Flying Finish: career mode for Richard Burns Rally","description":"A free career mode for Richard Burns Rally with RallySimFans. Club rallies to the Global Rally Championship, with a crew, a service park, budgets, rivals and a story.","url":"https://flying-finish-rallysport.github.io/","image":"https://flying-finish-rallysport.github.io/img/og.jpg","genre":["Racing","Rally","Simulation"],"gamePlatform":"PC","operatingSystem":"Windows 10, Windows 11","applicationCategory":"Game","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"The Flying Finish team"},"downloadUrl":"https://github.com/Flying-Finish-Rallysport/flying-finish/releases/latest","softwareVersion":"0.9.0","keywords":"Richard Burns Rally, RBR, RSF, RallySimFans, career mode, rally sim, mod"}
+{"@context":"https://schema.org","@type":"VideoGame","name":"Flying Finish","alternateName":"Flying Finish: career mode for Richard Burns Rally","description":"A free career mode for Richard Burns Rally with RallySimFans. Club rallies to the Global Rally Championship, with a crew, a service park, budgets, rivals and a story.","url":"https://flying-finish-rallysport.github.io/","image":"https://flying-finish-rallysport.github.io/img/og.jpg","genre":["Racing","Rally","Simulation"],"gamePlatform":"PC","operatingSystem":"Windows 10, Windows 11","applicationCategory":"Game","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"The Flying Finish team"},"downloadUrl":"https://github.com/Flying-Finish-Rallysport/flying-finish/releases/latest","softwareVersion":"0.9.1","keywords":"Richard Burns Rally, RBR, RSF, RallySimFans, career mode, rally sim, mod"}
 </script>
 <link rel="canonical" href="https://flying-finish-rallysport.github.io/">
 </head>
@@ -248,7 +248,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 <section class="dl" id="download"><div class="wrap">
   <div class="kicker">Download</div>
   <h2>Get Flying Finish</h2>
-  <p style="margin-top:16px;padding:12px 16px;border-left:4px solid #ff7a00;background:rgba(255,122,0,.10)"><b>Flying Finish is being updated for the new RSF Launcher (the RSF update of 13 Dec 2026). Downloads are back soon.</b></p>
   <div class="dlbox" style="margin-top:32px">
     <div>
       <div class="req">
@@ -262,22 +261,23 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <p class="note" style="margin-top:12px">No RSF yet? It's free at <a href="https://www.rallysimfans.hu" rel="noopener">rallysimfans.hu</a>. Setup will point you there if it can't find it.</p>
       </div>
       <div class="files" id="files">
-        <div class="file"><code>FlyingFinish-Setup-0.9.0.exe</code><span class="btn sm" style="opacity:.6;cursor:default">Coming soon</span></div>
-        <div class="file"><code>FlyingFinish-Setup-0.9.0-1.bin</code><span class="btn sm" style="opacity:.6;cursor:default">Coming soon</span></div>
-        <div class="file"><code>FlyingFinish-Setup-0.9.0-2.bin</code><span class="btn sm" style="opacity:.6;cursor:default">Coming soon</span></div>
+        <div class="file"><code>FlyingFinish-Setup-0.9.1.exe</code><a class="btn pri sm" href="https://github.com/Flying-Finish-Rallysport/flying-finish/releases/latest/download/FlyingFinish-Setup-0.9.1.exe">Download</a></div>
+        <div class="file"><code>FlyingFinish-Setup-0.9.1-1.bin</code><a class="btn pri sm" href="https://github.com/Flying-Finish-Rallysport/flying-finish/releases/latest/download/FlyingFinish-Setup-0.9.1-1.bin">Download</a></div>
+        <div class="file"><code>FlyingFinish-Setup-0.9.1-2.bin</code><a class="btn pri sm" href="https://github.com/Flying-Finish-Rallysport/flying-finish/releases/latest/download/FlyingFinish-Setup-0.9.1-2.bin">Download</a></div>
+<div class="file"><code>FlyingFinish-Setup-0.9.1-3.bin</code><a class="btn pri sm" href="https://github.com/Flying-Finish-Rallysport/flying-finish/releases/latest/download/FlyingFinish-Setup-0.9.1-3.bin">Download</a></div>
       </div>
-      <p class="note">All three files are needed. Put them in the same folder. <a href="https://github.com/Flying-Finish-Rallysport/flying-finish/releases">All releases and checksums</a></p>
+      <p class="note">All four files are needed. Put them in the same folder. <a href="https://github.com/Flying-Finish-Rallysport/flying-finish/releases">All releases and checksums</a></p>
     </div>
     <div>
       <h3>Install in five steps</h3>
       <ol class="steps">
-        <li>Download <b>all three files</b> into the same folder.</li>
-        <li>Run <code class="k">FlyingFinish-Setup-0.9.0.exe</code>. It finds the .bin files by itself.</li>
+        <li>Download <b>all four files</b> into the same folder.</li>
+        <li>Run <code class="k">FlyingFinish-Setup-0.9.1.exe</code>. It finds the .bin files by itself.</li>
         <li>Windows will say <b>"Windows protected your PC"</b>, because Flying Finish isn't code-signed. Click <b>More info</b>, then <b>Run anyway</b>.</li>
         <li>Point setup at your RSF Richard Burns Rally folder, and pick where Flying Finish goes (not under Program Files).</li>
         <li>Setup copies the game into its own folder. On a big install that takes a while. Then Flying Finish opens. Your first career starts at a festival. Go and meet people.</li>
       </ol>
-      <p class="note">Want to check the files first? In PowerShell, in that folder: <code class="k">Get-FileHash .\FlyingFinish-Setup-0.9.0* -Algorithm SHA256</code> and compare with the checksums on the release page.</p>
+      <p class="note">Want to check the files first? In PowerShell, in that folder: <code class="k">Get-FileHash .\FlyingFinish-Setup-0.9.1* -Algorithm SHA256</code> and compare with the checksums on the release page.</p>
       <p class="note">A full Player's Manual comes with the game. Open it from Rally University in the app.</p>
     </div>
   </div>
