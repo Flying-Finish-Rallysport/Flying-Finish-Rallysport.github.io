@@ -96,6 +96,18 @@ details p{color:#cfcbc2;margin:12px 0 0}
 .card p{color:#cfcbc2;margin:10px 0 0}
 footer{padding:48px 0 64px;color:var(--mute);font-size:15px;border-top:1px solid #222}
 footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.cmpi{color:#cfcbc2;font-size:19px;max-width:860px;margin:18px 0 0}
+table.cmp{width:100%;border-collapse:collapse;margin-top:36px;background:var(--panel);border:1px solid #262626}
+table.cmp th,table.cmp td{text-align:left;vertical-align:top;padding:16px 18px;border-bottom:1px solid var(--line)}
+table.cmp thead th{font-family:"Barlow Condensed";text-transform:uppercase;letter-spacing:.05em;font-size:22px;background:#151515}
+table.cmp thead th.ff{color:var(--amber)}
+table.cmp tbody th{font-family:"Barlow Condensed";text-transform:uppercase;letter-spacing:.04em;font-size:17px;color:var(--mute);width:20%;font-weight:700}
+table.cmp td{color:#d9d5cc;width:40%}
+table.cmp td.ff{border-left:3px solid var(--amber)}
+.cmph{margin-top:64px}
+.cmpfair{margin-top:40px;background:var(--panel);border-left:4px solid #6a6a6a;padding:22px 26px;border-radius:2px;color:#cfcbc2}
+.cmpfair b{color:var(--text)}
+@media (max-width:700px){table.cmp th,table.cmp td{padding:12px 10px;font-size:15px}table.cmp tbody th{width:26%}}
 #lb{position:fixed;inset:0;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;z-index:50;cursor:zoom-out;padding:3vw}
 #lb.on{display:flex}
 #lb img{max-height:94vh;box-shadow:0 0 80px #000}
@@ -112,6 +124,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <a href="#top"><img src="img/logo_900.webp" alt="Flying Finish"></a>
   <a class="l h" href="#career">The career</a>
   <a class="l h" href="#screens">Screens</a>
+  <a class="l h" href="#compare">Vs Rally Legend</a>
   <a class="l h" href="#faq">FAQ</a>
   <a class="l h" href="press.html">Press</a>
   <span class="sp"></span>
@@ -226,6 +239,40 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   </div>
 </div></section>
 
+<section id="compare" style="padding-top:20px"><div class="wrap">
+  <div class="kicker">Flying Finish and Rally Legend</div>
+  <h2>Two careers for RBR. Here's the difference.</h2>
+  <p class="cmpi">RallySimFans added Rally Legend to RSF in December 2026. It's free, it's fun, and it's built right into RSF. Flying Finish is free too, and it's a different kind of career. Here they are side by side, so you can pick one, or play both.</p>
+  <table class="cmp">
+    <thead><tr><th></th><th>Rally Legend</th><th class="ff">Flying Finish</th></tr></thead>
+    <tbody>
+      <tr><th>Price</th><td>Free</td><td class="ff">Free</td></tr>
+      <tr><th>Online or offline</th><td>Offline</td><td class="ff">Offline</td></tr>
+      <tr><th>Where it lives</th><td>Built into RSF. Nothing extra to install.</td><td class="ff">A separate Windows app. It makes its own copy of the game, so you need the size of your RBR folder plus about 4 GB free.</td></tr>
+      <tr><th>Kind of career</th><td>Roguelike runs. You drive a championship rally by rally across a map. When a run ends you start again, and keep your money, cars and skills for the next one.</td><td class="ff">One long career over many seasons, from a club festival to the Global Rally Championship. Licences decide which rallies you can enter.</td></tr>
+      <tr><th>How you move up</th><td>An RPG-style skill tree: money and entry fees, mechanics, co-driver accuracy and how far you can move on the map.</td><td class="ff">Your results. Licences, sponsors, team offers, and a balance shown as how many more rallies you can afford.</td></tr>
+      <tr><th>Your first car</th><td>A Wartburg 353</td><td class="ff">A borrowed car at a rally festival. After that, 48 cars in five classes to buy, sell and paint.</td></tr>
+      <tr><th>Stages</th><td>RSF's stages</td><td class="ff">RSF's stages, plus 48 of our own that you won't find anywhere else</td></tr>
+      <tr><th>Made by</th><td>The RallySimFans team. New in RSF v76, and RSF says more is coming.</td><td class="ff">The Flying Finish team. Version 1.0.1.</td></tr>
+    </tbody>
+  </table>
+
+  <h3 class="cmph">What Flying Finish adds</h3>
+  <div class="cols3">
+    <div class="card"><b class="cond">Rallies that go wrong</b><p>Like real ones. Stages get cancelled (reindeer on the road, a bushfire, the radios down), red-flagged and restarted, or pushed into the evening by fog.</p></div>
+    <div class="card"><b class="cond">A stamped time card</b><p>Every control, its target time and the marshal's stamp. Late out of service is a red stamp and a penalty.</p></div>
+    <div class="card"><b class="cond">Damage you hear</b><p>A strange noise on the road section after a stage. Brake pads that start to grind, a gearbox that whines. Inspect it, fix it, or gamble and drive on.</p></div>
+    <div class="card"><b class="cond">A co-driver with a mind of their own</b><p>Your bond goes up with clean stages and down with offs, and a co-driver who's had enough may leave. Mark a wrong call from the car, and the two of you go through it at the stop control.</p></div>
+    <div class="card"><b class="cond">Rivals with their own seasons</b><p>Named rivals with their own cars, their own walk-on music and opinions about you, posted for everyone to see.</p></div>
+    <div class="card"><b class="cond">The phone and the press</b><p>Three social apps, phone calls that change your money and your followers, a breakfast show with your results in it, and a magazine spread after every rally.</p></div>
+    <div class="card"><b class="cond">Your driving, read back</b><p>After a stage, a map of your own line, coloured by speed, with every hit and spin pinned. Driving DNA tells you how you drive, not just how fast.</p></div>
+    <div class="card"><b class="cond">An engineer who asks</b><p>The engineer reads your run and asks real questions, such as "at 2.3 km, did the rear step out under braking?". Your answers change the setup.</p></div>
+    <div class="card"><b class="cond">48 stages of our own</b><p>Built for Flying Finish and placed in its championships. You won't find them anywhere else.</p></div>
+  </div>
+
+  <div class="cmpfair"><b>What Rally Legend does well:</b> it's built into RSF, so there's nothing to install and no second copy of the game. Runs are quick and easy to replay, the skill tree gives every run a point, and it comes from the people who keep RBR alive. If you want a fast roguelike, play Rally Legend. If you want a whole career with a story, play Flying Finish.<br><br><b>Who makes Flying Finish:</b> a small team of rally fans, with AI helping, and it's free for everyone. We used AI to make the art. We're passionate about getting this right. When players tell us something's broken, we fix it and ship the fix as fast as we can. Thank you to everyone who has reported a bug and waited for the fix.</div>
+</div></section>
+
 <section id="screens" style="padding-top:20px"><div class="wrap">
   <div class="kicker">Screens</div>
   <h2>Have a look round</h2>
@@ -293,6 +340,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   <details><summary>Does it include Richard Burns Rally?</summary><p>No. You need your own copy of RBR with RallySimFans. Flying Finish ships no part of the game itself, and no other author's plugin.</p></details>
   <details><summary>Wheel, pad or keyboard?</summary><p>All three. Every menu works with a pad, and the in-stage controls are listed in the manual.</p></details>
   <details><summary>How do I uninstall?</summary><p>Windows Settings, Apps, Flying Finish. Setup then asks separately about the game folder and your careers. Both are kept unless you say yes.</p></details>
+  <details><summary>How is it different from Rally Legend?</summary><p>Rally Legend is RSF's own career mode: roguelike runs across a map, built into RSF. Flying Finish is a separate app with one long career over many seasons, a full rally weekend, a crew, rivals and a story, and 48 stages of its own. Both are free. There's a <a href="#compare">side-by-side here</a>.</p></details>
+  <details><summary>Did you use AI?</summary><p>Yes. Flying Finish is made by a small team, with AI helping, and we used AI to make the art.</p></details>
   <details><summary>I found a bug. Where do I tell you?</summary><p>Press F1 on any screen in the game, pick what it's about and type a note. It comes straight to us with the screen you were on. No account needed. Or email <a href="mailto:flyingfinishrally@gmail.com">flyingfinishrally@gmail.com</a>.</p></details>
 </div></section>
 
